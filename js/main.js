@@ -244,7 +244,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <p class="quiz-step-sub">Escolha a alternativa que mais ressoa com seu coração neste momento:</p>
       <div class="quiz-options quiz-options--2col">
         ${QUIZ_AREAS.map((a) => `
-          <button type="button" class="quiz-option" data-area="${a.id}">
+          <button type="button" class="quiz-option" data-area="${escapeHtml(a.id)}">
             <div><h4>${escapeHtml(a.title)}</h4><p>${escapeHtml(a.subtitle)}</p></div>
             <span class="quiz-option-cta">Selecionar ${icon('icon-arrow-right', 14)}</span>
           </button>
@@ -266,7 +266,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <p class="quiz-step-sub">Isso ajuda a entender a profundidade do emaranhamento sistêmico:</p>
       <div class="quiz-options">
         ${QUIZ_DURATIONS.map((d) => `
-          <button type="button" class="quiz-option-line" data-duration="${d.id}">
+          <button type="button" class="quiz-option-line" data-duration="${escapeHtml(d.id)}">
             <span>${escapeHtml(d.label)}</span>${icon('icon-arrow-right', 16)}
           </button>
         `).join('')}
@@ -289,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <p class="quiz-step-sub">Escolha o que mais se aproxima do que você busca:</p>
       <div class="quiz-options">
         ${QUIZ_GOALS.map((g) => `
-          <button type="button" class="quiz-option-line" data-goal="${g.id}">
+          <button type="button" class="quiz-option-line" data-goal="${escapeHtml(g.id)}">
             <span>${escapeHtml(g.label)}</span>${icon('icon-arrow-right', 16)}
           </button>
         `).join('')}
@@ -398,11 +398,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.getElementById('bookingWhatsAppBtn').addEventListener('click', () => {
       if (!bookingForm.checkValidity()) { bookingForm.reportValidity(); return; }
-      window.open(buildWhatsAppUrl(getBookingWhatsAppMessage()), '_blank');
+      window.open(buildWhatsAppUrl(getBookingWhatsAppMessage()), '_blank', 'noopener,noreferrer');
     });
 
     document.getElementById('successWhatsAppBtn').addEventListener('click', () => {
-      window.open(buildWhatsAppUrl(getBookingWhatsAppMessage()), '_blank');
+      window.open(buildWhatsAppUrl(getBookingWhatsAppMessage()), '_blank', 'noopener,noreferrer');
     });
 
     document.getElementById('successResetBtn').addEventListener('click', () => {
@@ -475,12 +475,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.getElementById('modalWhatsAppBtn').addEventListener('click', () => {
       if (!modalForm.checkValidity()) { modalForm.reportValidity(); return; }
-      window.open(buildWhatsAppUrl(getModalWhatsAppMessage()), '_blank');
+      window.open(buildWhatsAppUrl(getModalWhatsAppMessage()), '_blank', 'noopener,noreferrer');
       closeBookingModal();
     });
 
     document.getElementById('modalSuccessWhatsAppBtn').addEventListener('click', () => {
-      window.open(buildWhatsAppUrl(getModalWhatsAppMessage()), '_blank');
+      window.open(buildWhatsAppUrl(getModalWhatsAppMessage()), '_blank', 'noopener,noreferrer');
     });
 
     document.getElementById('modalSuccessCloseBtn').addEventListener('click', closeBookingModal);

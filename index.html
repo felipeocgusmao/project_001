@@ -60,7 +60,7 @@
 <body>
 
   <!-- ===================== ÍCONES (sprite SVG reutilizável) ===================== -->
-  <svg style="display:none" aria-hidden="true">
+  <svg class="icon-sprite" aria-hidden="true">
     <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="icon-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.5 12.3 2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3.5 10h17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
@@ -149,10 +149,10 @@
         <li><a href="#faq">Dúvidas</a></li>
       </ul>
       <div class="mobile-drawer-actions">
-        <button type="button" class="btn btn-primary" data-open-modal style="width:100%;">
+        <button type="button" class="btn btn-primary u-full-width" data-open-modal>
           <svg width="16" height="16"><use href="#icon-calendar"/></svg> Agendar Sessão Agora
         </button>
-        <a href="https://wa.me/5518997374014?text=Ol%C3%A1%20Maze%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-outline" style="width:100%;">
+        <a href="https://wa.me/5518997374014?text=Ol%C3%A1%20Maze%2C%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-outline u-full-width">
           <svg width="16" height="16"><use href="#icon-chat"/></svg> Conversar no WhatsApp
         </a>
       </div>
@@ -685,11 +685,11 @@
             <div class="form-row">
               <div class="form-group">
                 <label for="formName" class="form-label">Nome Completo *</label>
-                <input type="text" id="formName" name="name" class="form-control" required placeholder="Como prefere ser chamado(a)?">
+                <input type="text" id="formName" name="name" class="form-control" required maxlength="120" autocomplete="name" placeholder="Como prefere ser chamado(a)?">
               </div>
               <div class="form-group">
                 <label for="formPhone" class="form-label">WhatsApp (com DDD) *</label>
-                <input type="tel" id="formPhone" name="whatsapp" class="form-control" required placeholder="(18) 99737-4014">
+                <input type="tel" id="formPhone" name="whatsapp" class="form-control" required maxlength="30" autocomplete="tel" inputmode="tel" placeholder="(18) 99737-4014">
               </div>
             </div>
 
@@ -710,13 +710,13 @@
 
             <div class="form-group">
               <label for="formMessage" class="form-label">Gostaria de adiantar brevemente sua queixa ou objetivo? (Opcional)</label>
-              <textarea id="formMessage" name="situation" rows="3" class="form-control" placeholder="Ex: Gostaria de constelar um padrão de relacionamentos difíceis ou desbloquear minha vida profissional..."></textarea>
+              <textarea id="formMessage" name="situation" rows="3" class="form-control" maxlength="1000" placeholder="Ex: Gostaria de constelar um padrão de relacionamentos difíceis ou desbloquear minha vida profissional..."></textarea>
             </div>
 
             <div class="form-group form-consent">
               <label class="consent-label" for="formConsent">
                 <input type="checkbox" id="formConsent" name="consent" required>
-                <span>Li e concordo com a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso</a>.</span>
+                <span>Li e concordo com a <a href="privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a> e os <a href="termos.html" target="_blank" rel="noopener noreferrer">Termos de Uso</a>.</span>
               </label>
             </div>
 
@@ -816,11 +816,11 @@
         <form id="modalForm">
           <div class="form-group">
             <label for="modalName" class="form-label">Seu Nome Completo *</label>
-            <input type="text" id="modalName" class="form-control" required placeholder="Seu nome">
+            <input type="text" id="modalName" class="form-control" required maxlength="120" autocomplete="name" placeholder="Seu nome">
           </div>
           <div class="form-group">
             <label for="modalPhone" class="form-label">Seu WhatsApp (com DDD) *</label>
-            <input type="tel" id="modalPhone" class="form-control" required placeholder="(18) 99737-4014">
+            <input type="tel" id="modalPhone" class="form-control" required maxlength="30" autocomplete="tel" inputmode="tel" placeholder="(18) 99737-4014">
           </div>
           <div class="form-group">
             <label for="modalService" class="form-label">Tema da sessão</label>
@@ -830,13 +830,13 @@
           <div class="form-group form-consent">
             <label class="consent-label" for="modalConsent">
               <input type="checkbox" id="modalConsent" required>
-              <span>Li e concordo com a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> e os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso</a>.</span>
+              <span>Li e concordo com a <a href="privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a> e os <a href="termos.html" target="_blank" rel="noopener noreferrer">Termos de Uso</a>.</span>
             </label>
           </div>
 
           <div class="modal-actions">
-            <button type="submit" class="btn btn-primary" style="width:100%;"><svg width="16" height="16"><use href="#icon-calendar"/></svg> Revisar e Continuar</button>
-            <button type="button" class="btn btn-sage-dark" style="width:100%;" id="modalWhatsAppBtn"><svg width="16" height="16"><use href="#icon-chat"/></svg> Chamar no WhatsApp Imediatamente</button>
+            <button type="submit" class="btn btn-primary u-full-width"><svg width="16" height="16"><use href="#icon-calendar"/></svg> Revisar e Continuar</button>
+            <button type="button" class="btn btn-sage-dark u-full-width" id="modalWhatsAppBtn"><svg width="16" height="16"><use href="#icon-chat"/></svg> Chamar no WhatsApp Imediatamente</button>
           </div>
           <p class="form-disclaimer"><svg width="13" height="13"><use href="#icon-shield"/></svg> Atendimento com sigilo e ética profissional.</p>
         </form>
@@ -847,7 +847,7 @@
         <h3>Falta só um passo!</h3>
         <p>Obrigada, <strong id="modalSuccessName"></strong>. Seu pedido ainda <strong>não foi enviado</strong>: toque no botão abaixo para enviá-lo pelo WhatsApp. A Maze responderá para o número <strong id="modalSuccessPhone"></strong> para confirmar seu horário.</p>
         <div class="booking-success-actions">
-          <button type="button" class="btn btn-sage-dark" style="width:100%;" id="modalSuccessWhatsAppBtn"><svg width="16" height="16"><use href="#icon-chat"/></svg> Enviar pelo WhatsApp Agora</button>
+          <button type="button" class="btn btn-sage-dark u-full-width" id="modalSuccessWhatsAppBtn"><svg width="16" height="16"><use href="#icon-chat"/></svg> Enviar pelo WhatsApp Agora</button>
           <button type="button" class="btn btn-ghost" id="modalSuccessCloseBtn">Fechar Janela</button>
         </div>
       </div>

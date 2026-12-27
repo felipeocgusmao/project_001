@@ -673,3 +673,7 @@ h1, h2, h3 { text-wrap: balance; }
 .legal-footer a { text-decoration: underline; text-underline-offset: 2px; }
 .legal-footer a:hover { color: #fff; }
 @media (max-width: 560px) { .legal-header .brand-text span { display: none; } }
+
+/* ---------- Utilidades (substituem estilos inline, p/ CSP sem 'unsafe-inline') ---------- */
+.icon-sprite { display: none; }
+.u-full-width { width: 100%; }
