@@ -1,0 +1,6 @@
+# Segredos e artefactos locais — nunca versionar
+.env
+.env.*
+!.env.example
+.vercel
+.DS_Store
